@@ -1,0 +1,10 @@
+{
+  "name": "willtonkin-skills",
+  "displayName": "Will Tonkin's skills",
+  "description": "Agent skills by Will Tonkin. Includes Shrink Wrap: secret-free, agent-to-agent handoff bundles for verifying integrations between dependent work.",
+  "author": { "name": "Will Tonkin" },
+  "homepage": "https://github.com/willtonkin/skills",
+  "repository": "https://github.com/willtonkin/skills",
+  "license": "MIT",
+  "keywords": ["skills", "handoff", "integration-testing", "contract-testing", "agents"]
+}

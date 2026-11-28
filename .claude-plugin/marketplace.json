@@ -1,0 +1,7 @@
+{
+  "name": "willtonkin",
+  "owner": { "name": "Will Tonkin" },
+  "plugins": [
+    { "name": "willtonkin-skills", "source": "./" }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "idempotencyKey": "sw-example-0001",
+  "type": "render",
+  "owner": { "id": "owner-001", "email": "user-001@example.com" }
+}

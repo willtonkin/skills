@@ -1,0 +1,31 @@
+{
+  "shrinkwrap": "0.1",
+  "kind": "results",
+  "topic": "jobs-api",
+  "in_reply_to": {
+    "topic": "jobs-api",
+    "sha256": "<sha256 of shrinkwrap-jobs-api-20261128.zip>"
+  },
+  "from": "Example Receiver",
+  "to": "Example Sender",
+  "created": "2026-11-29T10:20:00+01:00",
+  "files": [
+    {
+      "path": "RESULTS.md",
+      "reason": "verdict and per-check results",
+      "sha256": "59eb689c18fc3f961788cc03b7b611585bc48e0de9051ce9bdf9010eb132d328"
+    },
+    {
+      "path": "output/run.log",
+      "reason": "harness output, scrubbed",
+      "sha256": "b0a2da79ff09b6c58a68f374745473c3158cb117594cb7fe17e8823d40160033"
+    }
+  ],
+  "placeholders": [],
+  "redactions": [],
+  "excluded": [
+    "staging hostnames",
+    "test token"
+  ],
+  "data": "scrubbed"
+}
